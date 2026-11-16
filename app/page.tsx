@@ -148,13 +148,17 @@ export default function Home() {
           <ul className="space-y-4 mb-12">
             {stakes.map((item, i) => (
               <FadeIn key={i} delay={0.2 + i * 0.08}>
-                <li className="flex gap-4 text-[#c0bdb8] text-base leading-relaxed">
-                  <span className="flex h-[1lh] shrink-0 items-center text-[#2dd4bf]" aria-hidden="true">
-                    <svg width="8" height="10" viewBox="0 0 8 10">
-                      <path d="M0 0L8 5L0 10Z" fill="currentColor" />
-                    </svg>
-                  </span>
-                  <span>{item}</span>
+                <li className="pl-6 -indent-6 text-[#c0bdb8] text-base leading-relaxed">
+                  <svg
+                    width="8"
+                    height="10"
+                    viewBox="0 0 8 10"
+                    aria-hidden="true"
+                    className="inline-block align-middle mr-4 text-[#2dd4bf]"
+                  >
+                    <path d="M0 0L8 5L0 10Z" fill="currentColor" />
+                  </svg>
+                  {item}
                 </li>
               </FadeIn>
             ))}

@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: base, lastModified: new Date(), changeFrequency: "monthly", priority: 1 },
     { url: `${base}/pricing`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/investors`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/operator-insights`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
     ...postEntries,
     { url: `${base}/resources/ai-readiness-checklist`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },

@@ -57,6 +57,9 @@ export default function Footer() {
             <Link href="/operator-insights" className="text-xs text-[#999] hover:text-[#999] transition-colors">
               Operator Insights
             </Link>
+            <Link href="/investors" className="text-xs text-[#999] hover:text-[#999] transition-colors">
+              For Investors
+            </Link>
             <Link href="/contact" className="text-xs text-[#999] hover:text-[#999] transition-colors">
               Contact
             </Link>

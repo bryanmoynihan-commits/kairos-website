@@ -553,8 +553,8 @@ export default function Scorecard() {
             {fixQuestions.length > 0 ? (
               <ol className="space-y-4">
                 {fixQuestions.map((q, i) => (
-                  <li key={q.id} className="flex gap-4">
-                    <span className="font-mono text-sm text-[#2dd4bf] shrink-0 leading-relaxed pt-0.5">
+                  <li key={q.id} className="flex items-baseline gap-4">
+                    <span className="font-mono text-sm text-[#2dd4bf] shrink-0 leading-relaxed">
                       0{i + 1}
                     </span>
                     <div>

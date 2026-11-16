@@ -39,7 +39,8 @@ const SUMMARY = /^\*\*In short:\*\*\s*(.+?)\s*(?:\n\n|$)/s;
 // Splits the markdown on "## " headings: text before the first heading is the
 // intro, numbered headings become items, and the rest is kept as the outro.
 function splitSections(content: string) {
-  const [intro, ...chunks] = content.split(/^## /m);
+  // Normalize Windows line endings so local (CRLF) checkouts parse like production.
+  const [intro, ...chunks] = content.replace(/\r\n/g, "\n").split(/^## /m);
   const items: ResourceItem[] = [];
   const outro: string[] = [];
 

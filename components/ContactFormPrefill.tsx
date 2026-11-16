@@ -10,7 +10,9 @@ export default function ContactFormPrefill() {
   const params = useSearchParams();
   let message = "";
 
-  if (params.get("from") === "scorecard") {
+  if (params.get("from") === "partners") {
+    message = "I'd like to talk about a portfolio company: ";
+  } else if (params.get("from") === "scorecard") {
     const level = LEVELS[params.get("level") as LevelId];
     const weakest = AREAS.find((a) => a.id === params.get("weakest"));
     const score = Number(params.get("score"));

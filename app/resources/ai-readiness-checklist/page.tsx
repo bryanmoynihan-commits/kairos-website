@@ -149,8 +149,8 @@ export default function ChecklistPage() {
               {resource.items.map((item) => (
                 <li key={item.number} className="border-b border-[#1f1f1f]">
                   <details className="group/item">
-                    <summary className="flex items-start gap-5 cursor-pointer list-none py-5 [&::-webkit-details-marker]:hidden">
-                      <span className="font-mono text-sm text-[#2dd4bf] pt-1.5 shrink-0">
+                    <summary className="flex items-baseline gap-5 cursor-pointer list-none py-5 [&::-webkit-details-marker]:hidden">
+                      <span className="font-mono text-sm text-[#2dd4bf] shrink-0">
                         0{item.number}
                       </span>
                       <span className="flex-1">
@@ -163,7 +163,7 @@ export default function ChecklistPage() {
                       </span>
                       <span
                         aria-hidden="true"
-                        className="text-[#2dd4bf] text-2xl leading-none pt-1 transition-transform duration-300 group-open/item:rotate-45"
+                        className="text-[#2dd4bf] text-2xl leading-none transition-transform duration-300 group-open/item:rotate-45"
                       >
                         +
                       </span>

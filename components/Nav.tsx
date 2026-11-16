@@ -9,6 +9,7 @@ import TrackedLink from "@/components/TrackedLink";
 const navLinks = [
   { label: "Pricing", href: "/pricing" },
   { label: "Operator Insights", href: "/operator-insights", matchPrefix: true },
+  { label: "For Investors", href: "/investors" },
   { label: "Contact", href: "/contact" },
 ];
 

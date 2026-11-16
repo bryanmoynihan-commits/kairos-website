@@ -158,9 +158,9 @@ export default function RetainersSection() {
                     {tier.included.map((item) => (
                       <li
                         key={item}
-                        className="flex gap-2 text-sm text-[#c0bdb8] leading-relaxed"
+                        className="pl-[22px] -indent-[22px] text-sm text-[#c0bdb8] leading-relaxed"
                       >
-                        <span className="flex h-[1lh] shrink-0 items-center text-[#2dd4bf]">
+                        <span className="inline-block align-middle mr-2 text-[#2dd4bf] indent-0 [&>svg]:block">
                           <CheckIcon />
                         </span>
                         {item}
